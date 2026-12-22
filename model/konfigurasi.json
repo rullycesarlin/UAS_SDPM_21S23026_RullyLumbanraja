@@ -1,0 +1,26 @@
+{
+  "sensor": [
+    "PS1",
+    "PS2",
+    "PS3",
+    "PS4",
+    "PS5",
+    "PS6",
+    "EPS1",
+    "FS1",
+    "FS2"
+  ],
+  "kelas": [
+    73,
+    80,
+    90,
+    100
+  ],
+  "seed": 42,
+  "epoch": 60,
+  "batch": 32,
+  "lr": 0.001,
+  "model_terpilih": "CNN1D",
+  "tensorflow": "2.22.0",
+  "F1_uji_blok": 0.9856
+}

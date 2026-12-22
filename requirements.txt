@@ -1,0 +1,8 @@
+# Versi yang diuji (Python 3.13)
+numpy==2.5.3
+pandas==3.0.5
+matplotlib==3.11.2
+scikit-learn==1.9.1
+tensorflow==2.22.0
+keras==3.16.0
+jupyter

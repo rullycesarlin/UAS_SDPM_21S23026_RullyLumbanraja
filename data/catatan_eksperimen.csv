@@ -1,0 +1,15 @@
+No,Pertanyaan,Perubahan,Hasil awal,Hasil baru
+1,Apakah hitungan manual sama dengan Keras?,"NumPy, satu langkah gradient descent, eta=0.5",loss 0.374,loss 0.353
+2,Apakah pembagian acak terlalu optimistis?,Acak -> per blok -> per fase (RF),F1 0.998,F1 0.690 / 0.643
+3,Apakah urutan waktu membawa informasi?,Statistik ringkas -> sekuens (Regresi Logistik),F1 0.627,F1 0.814
+4,Dapatkah model bertahan saat kondisi pendingin berubah?,"Tanpa -> dengan pemusatan per siklus (CNN1D, antarfase)",F1 0.771,F1 0.804
+5,Perlukah aktivasi nonlinear?,"linear -> sigmoid / relu (MLP, 3 seed)",F1 0.914,F1 0.954 / 0.887
+6,Seberapa peka pelatihan terhadap learning rate?,1e-5 -> 1e-3 -> 1e-1,F1 0.364,F1 0.933 / 0.100
+7,Optimizer mana yang paling cepat konvergen?,SGD -> Adam (lr sama),F1 0.474,F1 0.933
+8,Apakah regularisasi membantu generalisasi?,"Tanpa -> dropout 0,3 (MLP, antarfase)",F1 0.743,F1 0.788
+9,Apakah posisi waktu kejadian penting bagi CNN?,Global average pooling -> flatten,F1 0.945,F1 0.975
+10,Bagaimana memperbaiki model rekuren yang lemah?,State terakhir -> semua langkah waktu (LSTM / GRU),F1 0.790 / 0.224,F1 0.890 / 0.950
+11,Bagaimana biaya mengubah ambang tindakan?,"0,5 -> ambang berbasis biaya 10:1",biaya 1370,biaya 1356
+12,Dapatkah kerusakan dikenali tanpa label kerusakan?,Bottleneck 2 -> 32,ROC-AUC 0.663,ROC-AUC 0.709
+13,Seberapa tahan model terhadap data poisoning?,Label salah 0% -> 40% (CNN1D),F1 0.975,F1 0.543
+14,Apa yang terjadi bila sensor terganggu?,Normal -> sinyal terlambat 1 detik (CNN1D),F1 0.975,F1 0.100
